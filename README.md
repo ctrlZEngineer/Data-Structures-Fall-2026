@@ -48,7 +48,7 @@ To clone and run any program locally on your computer:
 
 ```bash
 # Clone the repository
-git clone [https://github.com/duapervaiz/Data-Structures-Fall-2026.git](https://github.com/duapervaiz/Data-Structures-Fall-2026.git)
+git clone [https://github.com/ctrlZEngineer/Data-Structures-Fall-2026.git](https://github.com/ctrlZEngineer/Data-Structures-Fall-2026.git)
 
 # Navigate into the project folder
 cd Data-Structures-Fall-2026
